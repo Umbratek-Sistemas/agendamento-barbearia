@@ -124,8 +124,3 @@ app/Database/Seeds/DadosIniciaisSeeder.php → initial data (services, opening h
 sql/instalacao.sql                     → alternative installation via phpMyAdmin
 ```
 
-## Technical note about `vendor/`
-
-This project uses the CodeIgniter 4 "framework" distribution (which already includes the `system/` directory, so Composer is not required for it to run). The only two external core dependencies (`laminas/laminas-escaper` and `psr/log`) are already included in the `vendor/` directory with a minimal autoloader. You do not need to run `composer install` for the website to work.
-
-If you prefer, you can run `composer install` on the server to generate Composer's official autoloader. The project will continue to work normally either way.
